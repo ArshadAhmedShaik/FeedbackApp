@@ -1,0 +1,105 @@
+body {
+    background-color: antiquewhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box; 
+}
+
+h2 {
+    font-family: "Bebas Neue", sans-serif;
+    text-align: center;
+    letter-spacing: 0.1rem;
+    font-size: 3rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: transform 0.3s ease;
+    margin-top: 3rem;
+}
+
+h2:hover {
+    transform: translateY(-0.1rem);
+    color: brown;
+}
+
+.container {
+    height: fit-content;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    background-color: rgba(222,184,135, 0.25);
+    width: 0 auto;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+.card {
+    min-width: 20rem;
+    max-width: 400px;
+    background-color: aliceblue;
+    margin: 1rem;
+    padding: 1rem;
+    min-height: auto;
+    max-height: fit-content;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.subcard {
+    background-color: rgba(127, 255, 212, 0.3);
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.subcard p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+h3 {
+    text-align: center;
+    margin: 0;
+    margin-bottom: 1rem;
+}
+
+span {
+    color: chocolate;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    text-decoration: solid underline;
+    color: black;
+    font-size: large;
+    font-weight: 700;
+}
+
+.parent {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+
+
+
+
